@@ -1,4 +1,4 @@
-# godb
+# GoDB
 
 A database in Go
 
